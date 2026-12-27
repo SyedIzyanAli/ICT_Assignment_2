@@ -1,0 +1,100 @@
+/* Task 4: Styling the Page using CSS */
+body {
+    font-family: Verdana, Arial, sans-serif;
+    background-color: #dce8f2;
+    color: #1f2d3d;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+/* white card in the middle */
+.box {
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 25px 30px;
+    background-color: white;
+    border: 1px solid #b5c7d8;
+    border-top: 8px solid #1d4e79;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #1d4e79;
+    text-align: center;
+    font-size: 24px;
+}
+
+p {
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="number"],
+select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px;
+    border: 1px solid #9fb3c8;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+fieldset {
+    margin-top: 16px;
+    border: 1px solid #9fb3c8;
+    border-radius: 6px;
+}
+
+/* keep both radio buttons on one line */
+fieldset label {
+    display: inline-block;
+    margin: 5px 20px 5px 0;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #1d4e79;
+    border-radius: 6px;
+    background-color: white;
+    color: #1d4e79;
+    cursor: pointer;
+}
+
+#submitBtn {
+    background-color: #1d4e79;
+    color: white;
+}
+
+/* hover effect on Submit */
+#submitBtn:hover {
+    background-color: #2e7d32;
+    border-color: #2e7d32;
+}
+
+/* messages from JavaScript */
+.error {
+    color: #b00020;
+    font-weight: bold;
+}
+
+.success {
+    color: #1b5e20;
+    font-weight: bold;
+}
