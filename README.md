@@ -1,30 +1,38 @@
-ICT Assignment 2: OOP and Web Development
-Name: Izyan Ali
-Roll number: 26K-3084
-Course: Introduction to Information & Communication Technologies
-Instructor: Kinza
+<h1>ICT Assignment 2: OOP and Web Development</h1>
+<p>
+  Name: Izyan Ali<br>
+  Roll number: 26K-3084<br>
+  Course: Introduction to Information &amp; Communication Technologies<br>
+  Instructor: Kinza
+</p>
+<p>This is a small student system with a registration page.</p>
 
-A simple system to manage student information, with an online registration page.
+<h2>Assumptions</h2>
+<p>Some things weren't mentioned in the question, so I decided them like this.</p>
 
-Assumptions
+<h3>Tasks 1 and 2</h3>
+<ul>
+  <li>An empty student starts with ID 0, the name "Unknown" and 0 marks.</li>
+  <li>Marks can be decimals. Task 1 doesn't accept anything below 0 or above 100.</li>
+  <li>I didn't check marks in Task 2 because it's mainly about inheritance and overloading.</li>
+  <li>I used <code>display()</code> to show function overloading.</li>
+  <li>Grades in Task 2 follow the same rules as Task 5.</li>
+  <li>The names and numbers are just sample data.</li>
+</ul>
 
-The question did not specify these points, so the following choices were made.
+<h3>Tasks 3 and 4</h3>
+<ul>
+  <li>I added four programs: BS SE, BS CS, BS AI and BS Cyber Security.</li>
+  <li>The gender options are Male and Female.</li>
+  <li>I added a marks box to the form since Task 5 needs it.</li>
+  <li>The colours, fonts and layout were my choice.</li>
+</ul>
 
-Tasks 1 and 2
-The default constructor sets ID to 0, name to "Unknown" and marks to 0.
-Marks can have decimals. In Task 1, marks outside 0 to 100 are rejected with a message.
-Task 2 does not validate marks, to keep the focus on inheritance and overloading.
-display() was chosen for function overloading.
-Task 2 uses the grade criteria given in Task 5.
-Student names, IDs, ages and marks are made-up sample data.
-Tasks 3 and 4
-The program list is BS SE, BS CS, BS AI and BS Cyber Security.
-The gender options are Male and Female.
-A marks field was added to the form, because Task 5 needs marks.
-Colours, fonts and layout were chosen freely.
-Task 5
-Only name, roll number, email and marks are validated. Date of birth, program and gender are optional.
-A valid email means the form name@domain.something.
-Roll numbers have no fixed format; they only need to be non-empty.
-Decimal marks fall in the lower band until the next boundary is reached (79.5 is a B).
-Data is not saved. The page only shows a message.
+<h3>Task 5</h3>
+<ul>
+  <li>Only name, roll number, email and marks are checked. The other fields can be left empty.</li>
+  <li>An email should look like <code>name@domain.something</code>.</li>
+  <li>Any roll number is fine as long as it isn't empty.</li>
+  <li>Marks aren't rounded up, so 79.5 is still a B.</li>
+  <li>Nothing gets saved. The page only shows a message.</li>
+</ul>
